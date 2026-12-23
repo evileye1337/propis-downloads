@@ -1,0 +1,5 @@
+KhgsQbpVxUSMXDSEOdIwjcm50DufScIKlba2Y/nz9gz5le5XnFdyL8ja3ndfZDQ0tdXPnAn3Y3DMPoncnpAEAw==
+v1.2.0
+36dc8b37bf33361b1da6254eb74bbd656a0e6bb15d6893a41e99f769a83a7217  Propis-linux-x64
+d0f412a3c8ef04fed85204044a2bdd916014440f557071b784d474c080eead9d  Propis-linux-x64.tar.gz
+130c3daf2745f513e21adf543af1fadf061e256d4d54b1217182cdd9f8461e20  Propis-x64.exe
