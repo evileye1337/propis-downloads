@@ -1,6 +1,6 @@
-В версии v1.1.0 появились очередь на один лист, паузы для смены инструмента и дополнительные символы для конспектов.
+В Прописи v1.2.0 появились форматирование текста, импорт DOCX и Markdown, рисунки с обтеканием и локальное распознавание подписей. Почерк Иры расширен до 339 знаков. В окне XGSK можно включить управление стрелками. Подсказки доступны во вкладке «Инструкция».
 
-Version v1.1.0 adds a shared sheet queue, tool change pauses and additional handwriting symbols.
+Propis v1.2.0 adds rich text editing, DOCX and Markdown import, text wrapping around figures, offline label recognition, 339 handwriting glyphs, arrow-key controls and an in-app guide.
 
 Начиная с v1.0.0 Пропись предлагает обновления при запуске. Установите эту версию вручную один раз, если у вас более ранняя сборка.
 

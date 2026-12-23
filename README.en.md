@@ -49,9 +49,9 @@ Single-line fonts describe the path of the pen tip. Fonts marked «контур�
 
 For a pen heading, a pencil diagram and a pen caption, add three parts.
 
-1. Enter the first paragraph, select the paper size and click **＋ На лист** above the preview. The first part sets the sheet size.
+1. Enter the first paragraph, select the paper size and click **В очередь** above the preview. The first part sets the sheet size.
 2. Drag the text, click a blank point or enter the left and top offsets in millimetres. They position the upper left corner of the stroke bounds. To print just one part at a custom position, choose **Печатать очередь** now.
-3. Return to the editor and prepare the diagram in **Схема А4**. Commit any photo tracing with **Добавить штрихи** first. Click **＋ На лист** and adjust the scale on the shared sheet.
+3. Return to the editor and prepare the diagram in **＋ Рисунок**. Commit any photo tracing with **Добавить штрихи** first. Click **В очередь** and adjust the scale on the shared sheet.
 4. Return to **Конспект**, type the caption and add it the same way. Later edits do not affect snapshots already in the queue.
 5. In **Очередь**, check placement, order and tools. Overlapping frames trigger a warning. Fit the first tool and select **Печатать очередь**. **Печать страницы** prints the current editor page only.
 6. Before a tool change the plotter raises the holder and returns to work zero. Wait for the prompt, verify motion has stopped and fit the next tool with the same clearance. Move your hands away, confirm and click **Продолжить**. The app checks reported X, Y and Z. It cannot measure tip clearance or detect paper movement. Do not shift the carriage.
@@ -60,7 +60,7 @@ Both sample-based handwriting profiles include punctuation, quotes, arrows, subs
 
 ## Trace a diagram
 
-Choose portrait or landscape in **Схема А4**. Drop a JPG, PNG or WebP image onto the sheet. Use **Вписать** to fit and **Переместить** to reposition it.
+Choose portrait or landscape in **＋ Рисунок**. Drop a JPG, PNG or WebP image onto the sheet. Use **Вписать** to fit and **Переместить** to reposition it.
 
 - Select **Линии рисунка** for line art or **Контуры на фото** for photo edges. Reduce sensitivity if paper texture and shadows show up.
 - Review the preview and click **Добавить штрихи** to commit strokes. Reloading removes the reference photo and retains committed strokes.
@@ -93,3 +93,23 @@ The profile targets GRBL 1.3a identifying as ILoveLife 4axis dual Y. The editor 
 | No ink on paper | Check the pen or pencil, then verify clearance and contact on scrap paper. |
 | Missing settings | Check the browser profile and address. Other profiles and localhost have separate storage. |
 
+
+### Illustrated notes
+
+Open TXT, Markdown or DOCX to preview and insert plain text. Formatting and embedded pictures are not imported. Drop a photo or click **＋ Рисунок**. Clear any previous sketch if needed. Run **Распознать подпись** before tracing, correct the local Russian/English OCR output and choose **Под рисунок**. Check the mask, then commit the strokes with **Добавить штрихи** and click **Вставить в текст**.
+
+Drag the figure or choose left, right or a separate block. Figures stay on their assigned page. **Сюда** moves one to the current page. **В очередь** snapshots the layout with text and captions in pen and figures in pencil. To reflow text, edit the original layout and replace the queue after confirmation.
+
+### Editing and keypad controls
+
+The default handwriting uses Ira’s alphabet sample. The second profile uses her anatomy notes. Use the sliders or enter precise dimensions. **Найти** opens find and replace. **Список** toggles bullets on selected lines.
+
+Check clearance, lift the pen and select the movement step before enabling **Управлять стрелками** in the connected XGSK dialog. Tap ↑, ↓, ← or → for up, down, left or right. Wait for each move to finish. Closing the dialog, losing window focus or disconnecting disables keypad control.
+
+For small captions, select **Выделить область**, mark a rectangle and choose the single-line mode. Removing the background keeps traced strokes. Resetting the sketch clears its caption and strokes too. Use × on a figure card to remove an inserted copy. The last deletion can be undone until reload.
+
+### Formatting and label review
+
+Use **Редактор текста** to style selections, headings, lists and paragraph alignment. Select **Готово** to inspect the plotted strokes. Bold adds an extra pen pass. The compact field shows plain text. Make structural changes in the large editor to preserve list formatting.
+
+In sparse label mode, review the checkboxes before applying OCR. Short labels and uncertain fragments may be unchecked. Select the labels to include and uncheck false positives to keep their strokes. Editing the transcription alone does not change the mask.
