@@ -21,7 +21,7 @@ No GitHub account is required. Choose the file for your system under **Assets**.
 
 ## In-app updates
 
-Replace releases 1 and 2 manually once. Keep the executable in a writable folder. Starting with build 3, Propis checks for stable releases at startup. The editor remains usable offline.
+Replace versions older than v1.0.0 manually once. Keep the executable in a writable folder. Starting with v1.0.0, Propis checks for stable releases at startup. The editor remains usable offline.
 
 Click **Обновить** to download, verify and restart or **Позже** to defer. Click the build number in the header to check again. Finish printing and disconnect XGSK in all tabs first. Commit any strokes you need before restarting because the reference photo is temporary.
 

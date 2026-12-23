@@ -1,7 +1,7 @@
 name: Publish downloads
 on:
   push:
-    tags: ['build-*']
+    tags: ['v*.*.*']
   workflow_dispatch:
 permissions:
   contents: write
@@ -22,9 +22,10 @@ jobs:
           cd release
           sha256sum --check SHA256SUMS.txt
           flags=(--latest)
-          latest=$(gh release list --exclude-drafts --exclude-pre-releases --limit 100 --json tagName --jq '.[].tagName' | sort -V | tail -1)
-          if [[ -n "$latest" && "${latest#build-}" -gt "${GITHUB_REF_NAME#build-}" ]]; then flags=(--latest=false); fi
+          [[ "$GITHUB_REF_NAME" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          latest=$(gh release list --exclude-drafts --exclude-pre-releases --limit 100 --json tagName --jq '.[].tagName | select(startswith("v"))' | sort -V | tail -1)
+          if [[ -n "$latest" && "$(printf '%s\n' "$latest" "$GITHUB_REF_NAME" | sort -V | tail -1)" != "$GITHUB_REF_NAME" ]]; then flags=(--latest=false); fi
           gh release create "$GITHUB_REF_NAME" --verify-tag \
-            --title "Пропись · Propis #${GITHUB_REF_NAME#build-}" \
+            --title "Пропись $GITHUB_REF_NAME" \
             --notes-file ../.github/release-notes.md "${flags[@]}" \
             Propis-x64.exe Propis-linux-x64.tar.gz Propis-linux-x64 SHA256SUMS.txt update.txt
