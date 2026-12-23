@@ -1,0 +1,30 @@
+name: Publish downloads
+on:
+  push:
+    tags: ['build-*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref_type == 'tag' && github.event.deleted != true
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd release
+          sha256sum --check SHA256SUMS.txt
+          flags=(--latest)
+          latest=$(gh release list --exclude-drafts --exclude-pre-releases --limit 100 --json tagName --jq '.[].tagName' | sort -V | tail -1)
+          if [[ -n "$latest" && "${latest#build-}" -gt "${GITHUB_REF_NAME#build-}" ]]; then flags=(--latest=false); fi
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "Пропись · Propis #${GITHUB_REF_NAME#build-}" \
+            --notes-file ../.github/release-notes.md "${flags[@]}" \
+            Propis-x64.exe Propis-linux-x64.tar.gz Propis-linux-x64 SHA256SUMS.txt
