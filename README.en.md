@@ -19,6 +19,14 @@ No GitHub account is required. Choose the file for your system under **Assets**.
 3. Keep the console open while printing. If the editor does not appear, open `http://127.0.0.1:17843` in Chrome, Chromium or Edge.
 4. Use the same browser profile. Text, settings, the uploaded font and drawing strokes stay in local browser storage. Clearing site data removes them. Keep a separate copy of important text.
 
+## In-app updates
+
+Replace releases 1 and 2 manually once. Keep the executable in a writable folder. Starting with build 3, Propis checks for stable releases at startup. The editor remains usable offline.
+
+Click **Обновить** to download, verify and restart or **Позже** to defer. Click the build number in the header to check again. Finish printing and disconnect XGSK in all tabs first. Commit any strokes you need before restarting because the reference photo is temporary.
+
+The app retrieves signed release information from GitHub. Your text, drawings and settings stay on the device. Propis verifies the Ed25519 signature and the SHA-256 checksum before launching a replacement. If the file is read-only, move it to a writable personal folder and try again.
+
 ## Write a notebook page
 
 1. Open **Конспект** and paste your notes or open a TXT or MD file. Markdown is treated as plain text.

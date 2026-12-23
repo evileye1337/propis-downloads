@@ -27,4 +27,4 @@ jobs:
           gh release create "$GITHUB_REF_NAME" --verify-tag \
             --title "Пропись · Propis #${GITHUB_REF_NAME#build-}" \
             --notes-file ../.github/release-notes.md "${flags[@]}" \
-            Propis-x64.exe Propis-linux-x64.tar.gz Propis-linux-x64 SHA256SUMS.txt
+            Propis-x64.exe Propis-linux-x64.tar.gz Propis-linux-x64 SHA256SUMS.txt update.txt
