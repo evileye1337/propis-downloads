@@ -1,3 +1,7 @@
+В версии v1.1.0 появились очередь на один лист, паузы для смены инструмента и дополнительные символы для конспектов.
+
+Version v1.1.0 adds a shared sheet queue, tool change pauses and additional handwriting symbols.
+
 Начиная с v1.0.0 Пропись предлагает обновления при запуске. Установите эту версию вручную один раз, если у вас более ранняя сборка.
 
 From v1.0.0 onward, Propis offers updates at startup. Older builds require one manual upgrade.

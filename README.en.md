@@ -45,6 +45,19 @@ Single-line fonts describe the path of the pen tip. Fonts marked «контур�
 | **Писать змейкой** | Alternates direction on successive lines. This can reduce pen-up travel. |
 | **XGSK → Рабочий ноль на листе** | Sets the physical corner used as the coordinate origin. Position the carriage at the matching corner. |
 
+## Queue several parts on one sheet
+
+For a pen heading, a pencil diagram and a pen caption, add three parts.
+
+1. Enter the first paragraph, select the paper size and click **＋ На лист** above the preview. The first part sets the sheet size.
+2. Drag the text, click a blank point or enter the left and top offsets in millimetres. They position the upper left corner of the stroke bounds. To print just one part at a custom position, choose **Печатать очередь** now.
+3. Return to the editor and prepare the diagram in **Схема А4**. Commit any photo tracing with **Добавить штрихи** first. Click **＋ На лист** and adjust the scale on the shared sheet.
+4. Return to **Конспект**, type the caption and add it the same way. Later edits do not affect snapshots already in the queue.
+5. In **Очередь**, check placement, order and tools. Overlapping frames trigger a warning. Fit the first tool and select **Печатать очередь**. **Печать страницы** prints the current editor page only.
+6. Before a tool change the plotter raises the holder and returns to work zero. Wait for the prompt, verify motion has stopped and fit the next tool with the same clearance. Move your hands away, confirm and click **Продолжить**. The app checks reported X, Y and Z. It cannot measure tip clearance or detect paper movement. Do not shift the carriage.
+
+Both sample-based handwriting profiles include punctuation, quotes, arrows, subscripts and superscripts for expressions such as H₂O, 36.6 °C and ± 5%. Other fonts can use supplementary single-line glyphs for missing symbols.
+
 ## Trace a diagram
 
 Choose portrait or landscape in **Схема А4**. Drop a JPG, PNG or WebP image onto the sheet. Use **Вписать** to fit and **Переместить** to reposition it.
