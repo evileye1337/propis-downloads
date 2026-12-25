@@ -1,6 +1,14 @@
-В Прописи v1.2.0 появились форматирование текста, импорт DOCX и Markdown, рисунки с обтеканием и локальное распознавание подписей. Почерк Иры расширен до 339 знаков. В окне XGSK можно включить управление стрелками. Подсказки доступны во вкладке «Инструкция».
+Пропись v1.3.0
 
-Propis v1.2.0 adds rich text editing, DOCX and Markdown import, text wrapping around figures, offline label recognition, 339 handwriting glyphs, arrow-key controls and an in-app guide.
+- Выбирайте направление письма 0°, 90°, 180° или 270°. Для альбомного текста в вертикальной тетради выберите 90° или 270° и проверьте миниатюру листа.
+- Создавайте таблицы вручную, вставляйте ячейки из Excel или распознавайте фото с чёткой сеткой. Перед печатью проверьте значения. Для сетки и текста можно выбрать разные инструменты.
+- Вставляйте обводку фото в конспект одним нажатием или сначала доработайте линии вручную.
+
+Propis v1.3.0
+
+- Write in any of four directions. Choose 90° or 270° for landscape notes on a portrait sheet and check the bed preview.
+- Create tables, paste cells from Excel or recognize photos with clear grid lines. Review cell values before printing. You can assign separate tools to the grid and text.
+- Insert traced images in one click or adjust strokes by hand first.
 
 Начиная с v1.0.0 Пропись предлагает обновления при запуске. Установите эту версию вручную один раз, если у вас более ранняя сборка.
 
